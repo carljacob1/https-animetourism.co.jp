@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- wexal_pst_init.js does not exist -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AnimeTourism Inc. | 株式会社アニメツーリズム</title>
+<meta name="description" content="AnimeTourism Inc. はアニメファンと地域をつなぎ、新しい観光の形を創造する会社です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/index-page.css">
+<link rel="icon" href="https://animetourism.co.jp/img/animetourism_logo_min.png">
+<!-- Added Font Awesome for improved icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/17.0.2/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/17.0.2/umd/react-dom.production.min.js"></script>
+</head>
+<body id="index">
+<header class="header">
+<div class="header__inner">
+<h1 class="header__logo">
+<a href="https://animetourism.co.jp/" class="header__logo-link" aria-label="AnimeTourism トップページへ">
+<img src="https://animetourism.co.jp/img/animetourism_logo2.jpg" alt="AnimeTourism" class="header__logo-img">
+</a>
+</h1>
+<nav class="header__nav">
+<ul class="header__nav-list">
+<li class="header__nav-item has-dropdown">
+<a href="business.html" class="header__nav-link">
+<i class="fas fa-briefcase nav-icon"></i>事業内容
+</a>
+<div class="dropdown-menu">
+<ul class="dropdown-menu__list">
+<li class="dropdown-menu__item">
+<a href="apps.html" class="dropdown-menu__link">JapanAnimeMapsの開発・運営</a>
+</li>
+<li class="dropdown-menu__item">
+<a href="loacl-activities.html" class="dropdown-menu__link">地域活性化事業の企画・運営</a>
+</li>
+<li class="dropdown-menu__item">
+<a href="contract-development.html" class="dropdown-menu__link">受託開発事業</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="header__nav-item has-dropdown">
+<a href="news.html" class="header__nav-link">
+<i class="fas fa-newspaper nav-icon"></i>お知らせ
+</a>
+<div class="dropdown-menu">
+<ul class="dropdown-menu__list">
+<li class="dropdown-menu__item">
+<a href="news.html" class="dropdown-menu__link">当社からの最新情報</a>
+</li>
+<li class="dropdown-menu__item">
+<a href="https://note.com/japananimemaps" class="dropdown-menu__link">公式note</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="header__nav-item has-dropdown">
+<a href="recruit.html" class="header__nav-link">
+<i class="fas fa-user-plus nav-icon"></i>採用情報
+</a>
+<!-- <div class="dropdown-menu">
+                            <ul class="dropdown-menu__list">
+                                <li class="dropdown-menu__item">
+                                    <a href="/concept" class="dropdown-menu__link">新卒採用</a>
+                                </li>
+                                <li class="dropdown-menu__item">
+                                    <a href="/concept" class="dropdown-menu__link">中途採用</a>
+                                </li>
+                            </ul>
+                        </div> -->
+</li>
+<li class="header__nav-item has-dropdown">
+<a href="aboutus.html" class="header__nav-link">
+<i class="fas fa-building nav-icon"></i>企業情報
+</a>
+<div class="dropdown-menu">
+<ul class="dropdown-menu__list">
+<li class="dropdown-menu__item">
+<a href="aboutus.html" class="dropdown-menu__link">私たちについて</a>
+</li>
+<li class="dropdown-menu__item">
+<a href="corporate-philosophy.html" class="dropdown-menu__link">企業理念</a>
+</li>
+<li class="dropdown-menu__item">
+<a href="corporate.html" class="dropdown-menu__link">会社概要</a>
+</li>
+<li class="dropdown-menu__item">
+<a href="member.html" class="dropdown-menu__link">メンバー紹介</a>
+</li>
+</ul>
+</div>
+</li>
+<li class="header__nav-item">
+<a href="contact.php" class="header__nav-link header__nav-link--contact">
+<i class="fas fa-envelope nav-icon"></i>お問い合わせ
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="hero__overlay"></div>
+<div class="hero__inner">
+<h2 class="hero__title">
+AnimeTourism
+<span class="hero__subtitle">
+IT×アニメツーリズムで<br>
+世の中の消費者行動<br>
+を変える。
+</span>
+</h2>
+<p class="hero__text">テクノロジーを活用し世界中の人々に新しい消費行動の選択肢を提供、<br>普及されていない新しい概念を浸透させる。</p>
+<p class="hero__text">私たちはアニメファンと地域をつなぎ<br>新しい観光の形を創造し続けます。</p>
+<div class="hero__stats">
+<p class="stats__item">AppStoreの平均レビュー <strong>4.4</strong><span class="app-badge">★★★★☆</span></p>
+<div class="stats__divider"></div>
+<p class="stats__item"><span class="app-store-text">AppStore</span> ランキング常に更新中！</p>
+<p class="stats__note">※ 2025年5月時点</p>
+</div>
+</div>
+<div class="hero__container">
+<div id="heroSlideshow"></div>
+</div>
+</section>
+<section class="strengths" id="strengths">
+<div class="container">
+<h2 class="section__title">STRENGTHS</h2>
+<div class="strengths__header">
+<h3 class="strengths__title">
+いいものを着実に寄り添ってつくる。<br>
+専任の担当者によるあなたのお悩みを解決
+</h3>
+</div>
+<div class="strengths__list">
+<div class="strength-item">
+<div class="strength-item__number">01</div>
+<div class="strength-item__content">
+<h4 class="strength-item__title">
+開発の経験が少なく<br>
+予算も時間も膨大にかかる
+</h4>
+<p class="strength-item__text">
+→ 専任のエンジニア担当者がつくから<br>
+理想のサービスを一緒に作れます。
+</p>
+</div>
+</div>
+<div class="strength-item">
+<div class="strength-item__number">02</div>
+<div class="strength-item__content">
+<h4 class="strength-item__title">
+IT開発を通じて新規<br>
+事業を最短で立ち上げたい。
+</h4>
+<p class="strength-item__text">
+→ 弊社だから提供できる<br>
+寄り添った開発で解決。
+</p>
+</div>
+</div>
+<div class="strength-item">
+<div class="strength-item__number">03</div>
+<div class="strength-item__content">
+<h4 class="strength-item__title">
+IT人材が社内にいない<br>
+エンジニアを採用できない
+</h4>
+<p class="strength-item__text">
+→ 寄り添った開発を行うから<br>
+一緒により良いものをつくれます。
+</p>
+</div>
+</div>
+</div>
+<div class="strengths__action">
+<a href="contract-development.html" class="button">受託開発の詳細へ <i class="fas fa-arrow-right button-icon"></i></a>
+</div>
+</div>
+</section>
+<section class="works" id="works">
+<div class="container">
+<h2 class="section__title">WORKS</h2>
+<h3 class="works__title">開発実績</h3>
+<div class="works__grid">
+<div class="work-card">
+<div class="work-card__image">
+<img src="https://animetourism.co.jp/img/apps_icon.png" alt="JapanAnimeMaps" loading="lazy">
+<div class="work-card__overlay">
+<span class="work-card__view">詳細を見る</span>
+</div>
+</div>
+<div class="work-card__content">
+<h4 class="work-card__title">JapanAnimeMaps</h4>
+<div class="work-card__tags">
+<span class="tag">アニメ</span>
+<span class="tag">旅行</span>
+<span class="tag">ポイント</span>
+<span class="tag">投稿型</span>
+</div>
+<p class="work-card__text">
+JapanAnimeMapsのモバイル開発。iOSアプリの構築からホームページ構築。
+</p>
+</div>
+</div>
+<!-- Added two more work cards for better display -->
+<div class="work-card">
+<div class="work-card__image">
+<img src="https://animetourism.co.jp/img/moe_sami.jpg" alt="地域活性化プロジェクト" loading="lazy">
+<div class="work-card__overlay">
+<span class="work-card__view">詳細を見る</span>
+</div>
+</div>
+<div class="work-card__content">
+<h4 class="work-card__title">地域活性化プロジェクト</h4>
+<div class="work-card__tags">
+<span class="tag">地域</span>
+<span class="tag">観光</span>
+<span class="tag">イベント</span>
+</div>
+<p class="work-card__text">
+地方自治体と連携したアニメツーリズムによる地域活性化プロジェクト。
+</p>
+</div>
+</div>
+<div class="work-card">
+<div class="work-card__image">
+<img src="https://animetourism.co.jp/img/zyutaku.gif" alt="受託開発事例" loading="lazy">
+<div class="work-card__overlay">
+<span class="work-card__view">詳細を見る</span>
+</div>
+</div>
+<div class="work-card__content">
+<h4 class="work-card__title">受託開発事例</h4>
+<div class="work-card__tags">
+<span class="tag">カスタム開発</span>
+<span class="tag">Web</span>
+<span class="tag">アプリ</span>
+</div>
+<p class="work-card__text">
+クライアント様のニーズに合わせたカスタム開発事例。
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="voices" id="voices">
+<div class="container">
+<h2 class="section__title">INTERVIEW</h2>
+<h3 class="voices__title">お客様からの声</h3>
+<div class="voice-card">
+<div class="voice-card__grid">
+<div class="voice-card__content">
+<span class="voice-card__label">INTERVIEW</span>
+<h4 class="voice-card__title">
+アニメ好きには必見！
+</h4>
+<p class="voice-card__text">
+色々なアニメの聖地巡礼に行けることはもちろん。コミュニティー機能とか追加されて今後アニメオタクに使える機能になることを期待できるアプリ！使いやすいUIと豊富な情報量で旅行計画が立てやすいです。
+</p>
+<div class="voice-card__author">
+<p class="author__company">AppStoreレビューより</p>
+<p class="author__name">
+ぱくまねらわ様
+</p>
+</div>
+</div>
+<div class="voice-card__screenshots">
+<img src="/api/placeholder/150/150" alt="アプリスクリーンショット 1" loading="lazy">
+<img src="/api/placeholder/150/150" alt="アプリスクリーンショット 2" loading="lazy">
+<img src="/api/placeholder/150/150" alt="アプリスクリーンショット 3" loading="lazy">
+<img src="/api/placeholder/150/150" alt="アプリスクリーンショット 4" loading="lazy">
+<img src="/api/placeholder/150/150" alt="アプリスクリーンショット 5" loading="lazy">
+<img src="/api/placeholder/150/150" alt="アプリスクリーンショット 6" loading="lazy">
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+<div class="footer__content">
+<div class="footer__info">
+<a href="/" class="footer__logo">
+<img src="https://animetourism.co.jp/img/company_logo.png" alt="AnimeTourism" class="footer__logo-img">
+</a>
+<p class="footer__address">
+〒150-0043<br>
+東京都渋谷区道玄坂1-10-8 渋谷道玄坂東急ビル
+</p>
+<!-- ソーシャルリンク -->
+<div class="footer__social">
+<a href="https://x.com/JapanAnimeMaps" class="social-link" aria-label="Twitter"><i class="fab fa-x"></i></a>
+<a href="https://www.tiktok.com/@japan_anime_maps?is_from_webapp=1&sender_device=pc" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+<a href="https://www.instagram.com/japananimemaps_seichi_junrei?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+</div>
+</div>
+<nav class="footer__nav">
+<ul class="footer__nav-list">
+<li><a href="business.html">事業内容</a></li>
+<li><a href="news.html">お知らせ</a></li>
+<li><a href="recruit.html">採用情報</a></li>
+<li><a href="aboutus.html">企業情報</a></li>
+<li><a href="contact.html">お問い合わせ</a></li>
+</ul>
+</nav>
+</div>
+<!-- サイトマップなどのリンク追加 -->
+<div class="footer__links">
+<ul class="footer__links-list">
+<li class="footer__links-item"><a href="sitemap.html" class="footer__links-link">サイトマップ</a></li>
+<li class="footer__links-item"><a href="privacy.html" class="footer__links-link">プライバシーポリシー</a></li>
+<li class="footer__links-item"><a href="terms.html" class="footer__links-link">利用規約</a></li>
+<li class="footer__links-item"><a href="faq.html" class="footer__links-link">よくある問い合わせ</a></li>
+</ul>
+</div>
+<p class="footer__copyright">© 2024-2025 AnimeTourism Inc. All Rights Reserved.</p>
+</div>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/work-card-link.js"></script>
+</body>
+</html>
